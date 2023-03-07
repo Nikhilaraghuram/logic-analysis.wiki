@@ -1,2 +1,2 @@
 * adder
-  * https://github.com/Nikhilaraghuram/logic-analysis/wiki/Behavioural-Synthesis
+  * [hello] (https://github.com/Nikhilaraghuram/logic-analysis/wiki/Behavioural-Synthesis)
